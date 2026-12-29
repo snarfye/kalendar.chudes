@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Интерактивный плакат телеканала «Календарь чудес». Листайте календарь, переключайте эфир и зажигайте свечи.">
+  <title>Календарь чудес — праздничный телеканал</title>
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+  <main class="page">
+    <section class="slide intro" aria-label="Отрывной календарь">
+      <div class="intro-stars" aria-hidden="true">
+        <img src="assets/sky-7.svg" alt="">
+        <img src="assets/sky-4.svg" alt="">
+      </div>
+      <div class="garlands" aria-hidden="true">
+        <img class="art intro-blue" src="assets/flag-1.svg" alt="">
+        <img class="art intro-pink" src="assets/flag-2.svg" alt="">
+        <div class="string left-high">
+          <picture class="flags">
+            <source media="(max-width: 680px)" srcset="assets/flags-left-high-phone.svg">
+            <img src="assets/flags-left-high.svg" alt="">
+          </picture>
+        </div>
+        <div class="string left-low">
+          <picture class="flags">
+            <source media="(max-width: 680px)" srcset="assets/flags-left-low-phone.svg">
+            <img src="assets/flags-left-low.svg" alt="">
+          </picture>
+        </div>
+        <div class="string right-high">
+          <picture class="flags">
+            <source media="(max-width: 680px)" srcset="assets/flags-right-high-phone.svg">
+            <img src="assets/flags-right-high.svg" alt="">
+          </picture>
+        </div>
+        <div class="string right-low">
+          <picture class="flags">
+            <img src="assets/flags-right-low.svg" alt="">
+          </picture>
+        </div>
+      </div>
+      <div class="calendar" role="radiogroup" aria-label="Листы календаря" aria-describedby="calendar-help">
+        <span id="calendar-help" class="visually-hidden">Нажмите на календарь или переключайте листы стрелками на клавиатуре.</span>
+        <div class="stack"></div>
+        <input class="turn" type="radio" name="calendar" id="turn-1" aria-label="Оторвать лист «ЧУДЕС»">
+        <input class="turn" type="radio" name="calendar" id="turn-2" aria-label="Оторвать лист «СЧАСТЬЯ»">
+        <input class="turn" type="radio" name="calendar" id="turn-3" aria-label="Оторвать лист «ВЕСЕЛЬЯ»">
+        <input class="turn" type="radio" name="calendar" id="turn-4" aria-label="Оторвать лист «РАДОСТИ»">
+        <div class="paper paper-1">
+          <img class="spark" src="assets/paper-star.svg" alt="">
+          <span class="word">
+            <svg viewBox="0 0 621 190" role="img" aria-label="ЧУДЕС">
+              <text x="310.5" y="140" font-size="134" textLength="366" lengthAdjust="spacingAndGlyphs">ЧУДЕС</text>
+            </svg>
+          </span>
+          <img class="fold" src="assets/paper-fold.svg" alt="">
+        </div>
+        <div class="paper paper-2">
+          <img class="spark" src="assets/paper-star-blue.svg" alt="">
+          <span class="word">
+            <svg viewBox="0 0 621 190" role="img" aria-label="СЧАСТЬЯ">
+              <text x="310.5" y="140" font-size="132" textLength="498" lengthAdjust="spacingAndGlyphs">СЧАСТЬЯ</text>
+            </svg>
+          </span>
+          <img class="fold" src="assets/paper-fold.svg" alt="">
+        </div>
+        <div class="paper paper-3">
+          <img class="spark" src="assets/paper-star.svg" alt="">
+          <span class="word">
+            <svg viewBox="0 0 621 190" role="img" aria-label="ВЕСЕЛЬЯ">
+              <text x="310.5" y="140" font-size="132" textLength="498" lengthAdjust="spacingAndGlyphs">ВЕСЕЛЬЯ</text>
+            </svg>
+          </span>
+          <img class="fold" src="assets/paper-fold.svg" alt="">
+        </div>
+        <div class="paper paper-4">
+          <img class="spark" src="assets/paper-star-blue.svg" alt="">
+          <span class="word">
+            <svg viewBox="0 0 621 190" role="img" aria-label="РАДОСТИ">
+              <text x="310.5" y="140" font-size="132" textLength="498" lengthAdjust="spacingAndGlyphs">РАДОСТИ</text>
+            </svg>
+          </span>
+          <img class="fold" src="assets/paper-fold.svg" alt="">
+        </div>
+        <img class="corner" src="assets/paper-corner.svg" alt="">
+        <div class="cover">
+          <h1 aria-label="Календарь чудес">
+            <svg viewBox="0 0 621 126" role="img" aria-label="КАЛЕНДАРЬ">
+              <text x="310.5" y="90" font-size="86" textLength="538" lengthAdjust="spacingAndGlyphs">КАЛЕНДАРЬ</text>
+            </svg>
+          </h1>
+          <img class="hole hole-left" src="assets/hole-left.svg" alt="">
+          <img class="hole hole-right" src="assets/hole-right.svg" alt="">
+          <span class="clip clip-left"></span>
+          <span class="clip clip-right"></span>
+        </div>
+      </div>
+      <div class="ticker">
+        <div class="track">
+          <p><img src="assets/dot.svg" alt="">Празднуйте вместе<span> с нами</span>!</p>
+          <p aria-hidden="true"><img src="assets/dot.svg" alt="">Празднуйте вместе<span> с нами</span>!</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide tv-wall" aria-label="Праздничные эфиры">
+      <svg class="art tv-bg-1" aria-hidden="true" preserveAspectRatio="none" overflow="visible" width="1985.63" height="729.97" viewBox="0 0 1985.63 729.97" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M1679.58 275.39C1391.03 296.511 1852.71 716.501 718.399 596.272C204.972 981.331 0 427.484 0 275.39C0 123.296 321.638 0 718.399 0C1115.16 0 2624.84 291.637 1679.58 275.39Z" fill="currentColor"/>
+      </svg>
+      <img class="art tv-bg-3" src="assets/tv-bg-3.svg" alt="">
+
+      <button type="button" class="tv tv-balloons" aria-label="Переключить сигнал. Шарики">
+        <img class="case" src="assets/case-balloons.svg" alt="">
+        <span class="panel"></span>
+        <span class="screen">
+          <img class="signal" src="assets/signal-balloons.svg" alt="">
+        </span>
+      </button>
+
+      <button type="button" class="tv tv-cake" aria-label="Переключить сигнал. Торт">
+        <img class="case" src="assets/case-cake.svg" alt="">
+        <span class="panel"></span>
+        <span class="screen">
+          <img class="show" src="assets/show-cake.svg" alt="">
+          <img class="signal" src="assets/signal-cake.svg" alt="">
+        </span>
+      </button>
+
+      <button type="button" class="tv tv-dance" aria-label="Переключить сигнал. Диско-шар">
+        <img class="case" src="assets/case-dance.svg" alt="">
+        <span class="panel"></span>
+        <span class="screen">
+          <img class="mini-disco" src="assets/show-dance.svg" alt="">
+          <img class="signal" src="assets/signal-dance.svg" alt="">
+        </span>
+      </button>
+
+      <button type="button" class="tv tv-masks" aria-label="Переключить сигнал. Маски">
+        <img class="case" src="assets/case-masks.svg" alt="">
+        <span class="panel"></span>
+        <span class="screen">
+          <img class="show" src="assets/show-masks.svg" alt="">
+          <img class="signal" src="assets/signal-masks.svg" alt="">
+        </span>
+      </button>
+    </section>
+
+    <section class="slide disco" aria-label="Дискотека">
+      <img class="art tv-bg-2" src="assets/tv-bg-2.svg" alt="">
+      <div class="sky" aria-hidden="true">
+        <img class="art sky-1" src="assets/sky-1.svg" alt="">
+        <img class="art sky-2" src="assets/sky-2.svg" alt="">
+        <img class="art sky-3" src="assets/sky-3.svg" alt="">
+        <img class="art sky-4" src="assets/sky-4.svg" alt="">
+        <img class="art sky-5" src="assets/sky-5.svg" alt="">
+        <img class="art sky-6" src="assets/sky-6.svg" alt="">
+        <img class="art sky-7" src="assets/sky-7.svg" alt="">
+        <img class="art sky-8" src="assets/sky-8.svg" alt="">
+        <img class="art sky-9" src="assets/sky-9.svg" alt="">
+        <img class="art sky-10" src="assets/sky-6.svg" alt="">
+        <img class="art sky-12" src="assets/sky-2.svg" alt="">
+        <img class="art sky-13" src="assets/sky-13.svg" alt="">
+        <img class="art sky-14" src="assets/sky-14.svg" alt="">
+        <img class="art sky-15" src="assets/sky-6.svg" alt="">
+      </div>
+      <div class="beams" aria-hidden="true">
+        <span></span><span></span><span></span><span></span>
+      </div>
+      <label class="mirror">
+        <input type="checkbox" id="party" aria-label="Диско-режим">
+        <span class="globe"><img src="assets/mirror-ball.svg" alt=""></span>
+        <span class="switch" aria-hidden="true">
+          <svg viewBox="0 0 460 210" preserveAspectRatio="none">
+            <path fill="currentColor" d="M29 79C18 27 68 8 116 15Q138 18 153 11C186 -5 212 17 251 11Q294 0 332 12C378 23 437 -5 430 77C469 100 464 141 416 147C386 151 373 166 364 187C348 221 289 192 245 202C200 212 177 195 132 203C87 211 85 169 62 159C43 149 9 153 4 120Q0 94 29 79Z"/>
+          </svg>
+          <span class="switch-text"><span>ВЫКЛЮЧАЙ</span><span>ВКЛЮЧАЙ</span>СВЕТ</span>
+        </span>
+      </label>
+    </section>
+
+    <section class="slide cake" aria-label="Праздничный торт">
+      <div class="cake-base" aria-hidden="true">
+        <span class="art cake-layer"></span>
+        <img class="cake-art" src="assets/cake.svg" alt="">
+      </div>
+
+      <div class="candle candle-1">
+        <input class="day" type="checkbox" checked aria-label="Свеча 1">
+        <input class="night" type="checkbox" aria-label="Свеча 1">
+        <img class="wax" src="assets/wax-1.svg" alt="">
+        <span class="unlit"><img src="assets/wax-top.svg" alt=""></span>
+        <span class="fire">
+          <img class="art light-1" src="assets/light-1.svg" alt="">
+          <img class="art core-1" src="assets/core-1.svg" alt="">
+        </span>
+      </div>
+
+      <div class="candle candle-2">
+        <input class="day" type="checkbox" checked aria-label="Свеча 2">
+        <input class="night" type="checkbox" aria-label="Свеча 2">
+        <img class="wax" src="assets/wax-2.svg" alt="">
+        <span class="unlit"><img src="assets/wax-top.svg" alt=""></span>
+        <span class="fire">
+          <img class="art light-2" src="assets/light-2.svg" alt="">
+          <img class="art core-2" src="assets/core-1.svg" alt="">
+        </span>
+      </div>
+
+      <div class="candle candle-3">
+        <input class="day" type="checkbox" checked aria-label="Свеча 3">
+        <input class="night" type="checkbox" aria-label="Свеча 3">
+        <img class="wax" src="assets/wax-3.svg" alt="">
+        <span class="unlit"><img src="assets/wax-top.svg" alt=""></span>
+        <span class="fire">
+          <img class="art light-3" src="assets/light-1.svg" alt="">
+          <img class="art core-3" src="assets/core-1.svg" alt="">
+        </span>
+      </div>
+
+      <div class="candle candle-4">
+        <input class="day" type="checkbox" checked aria-label="Свеча 4">
+        <input class="night" type="checkbox" aria-label="Свеча 4">
+        <img class="wax" src="assets/wax-4.svg" alt="">
+        <span class="unlit"><img src="assets/wax-top.svg" alt=""></span>
+        <span class="fire">
+          <img class="art light-4" src="assets/light-4.svg" alt="">
+          <img class="art core-4" src="assets/core-1.svg" alt="">
+        </span>
+      </div>
+
+      <div class="candle candle-5">
+        <input class="day" type="checkbox" checked aria-label="Свеча 5">
+        <input class="night" type="checkbox" aria-label="Свеча 5">
+        <img class="wax" src="assets/wax-5.svg" alt="">
+        <span class="unlit"><img src="assets/wax-top.svg" alt=""></span>
+        <span class="fire">
+          <img class="art light-5" src="assets/light-2.svg" alt="">
+          <img class="art core-5" src="assets/core-1.svg" alt="">
+        </span>
+      </div>
+
+      <div class="candle candle-6">
+        <input class="day" type="checkbox" checked aria-label="Свеча 6">
+        <input class="night" type="checkbox" aria-label="Свеча 6">
+        <img class="wax" src="assets/wax-6.svg" alt="">
+        <span class="unlit"><img src="assets/wax-top-narrow.svg" alt=""></span>
+        <span class="fire">
+          <img class="art light-6" src="assets/light-6.svg" alt="">
+          <img class="art core-6" src="assets/core-1.svg" alt="">
+        </span>
+      </div>
+
+      <div class="candle candle-7">
+        <input class="day" type="checkbox" checked aria-label="Свеча 7">
+        <input class="night" type="checkbox" aria-label="Свеча 7">
+        <img class="wax" src="assets/wax-7.svg" alt="">
+        <span class="unlit"><img src="assets/wax-top.svg" alt=""></span>
+        <span class="fire">
+          <img class="art light-7" src="assets/light-2.svg" alt="">
+          <img class="art core-7" src="assets/core-1.svg" alt="">
+        </span>
+      </div>
+      <div class="badge">
+        <picture>
+          <source media="(max-width: 680px)" srcset="assets/mobile-badge.svg">
+          <img src="assets/cake-badge.svg" alt="">
+        </picture>
+        <p>зажигай!</p>
+      </div>
+    </section>
+
+    <section class="slide finale" aria-label="О телеканале">
+      <img class="art end-star-1" src="assets/end-star-1.svg" alt="">
+      <img class="art end-star-2" src="assets/end-star-2.svg" alt="">
+      <img class="art end-star-3" src="assets/icing-20.svg" alt="">
+      <img class="art end-star-4" src="assets/end-star-4.svg" alt="">
+      <img class="art end-star-5" src="assets/end-star-5.svg" alt="">
+      <div class="cloud cloud-1">
+        <img src="assets/cloud-1.svg" alt="">
+        <p>24/7</p>
+      </div>
+      <div class="cloud cloud-2">
+        <img src="assets/cloud-2.svg" alt="">
+        <p>30<br>стран</p>
+      </div>
+      <div class="cloud cloud-3">
+        <img src="assets/cloud-3.svg" alt="">
+        <p>все<br>праздники</p>
+      </div>
+      <h2>До встречи<br>в эфире!</h2>
+      <div class="bunch" aria-hidden="true">
+        <img src="assets/balloons.svg" alt="">
+      </div>
+    </section>
+  </main>
+</body>
+</html>

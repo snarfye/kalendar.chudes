@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1600 -1600 3200 3200" preserveAspectRatio="none" fill="none">
+  <defs>
+    <path id="flag" d="M-44 0H44V155L0 101L-44 155Z" transform="translate(0 912)"/>
+    <g id="trio">
+      <use href="#flag" fill="#FECC36"/>
+      <use href="#flag" fill="#769ED2" transform="rotate(7)"/>
+      <use href="#flag" fill="#FF89C2" transform="rotate(14)"/>
+    </g>
+  </defs>
+  <use href="#trio"/>
+  <use href="#trio" transform="rotate(21)"/>
+  <use href="#trio" transform="rotate(42)"/>
+  <use href="#trio" transform="rotate(63)"/>
+  <use href="#trio" transform="rotate(84)"/>
+  <use href="#trio" transform="rotate(105)"/>
+</svg>

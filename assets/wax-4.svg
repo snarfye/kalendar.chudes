@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 49 250" preserveAspectRatio="none" fill="none">
+  <rect width="49" height="250" fill="#769ed2"/>
+  <g transform="translate(24.9565 152.833) rotate(-42.27) skewX(3.19) translate(-24.9565 -152.833)">
+    <svg x="-11.658" y="145.785" width="73.229" height="14.095" viewBox="0 0 73.2295 14.0951" overflow="visible" preserveAspectRatio="none">
+      <path d="M11.6874 0L73.2295 3.36235L62.8903 14.0951L0 12.1325L11.6874 0Z" fill="#FFF4E6"/>
+    </svg>
+  </g>
+  <g transform="translate(24.9565 88.6125) rotate(-42.27) skewX(3.19) translate(-24.9565 -88.6125)">
+    <svg x="-11.658" y="81.565" width="73.229" height="14.095" viewBox="0 0 73.2295 14.0951" overflow="visible" preserveAspectRatio="none">
+      <path d="M11.6874 0L73.2295 3.36235L62.8903 14.0951L0 12.1325L11.6874 0Z" fill="#FFF4E6"/>
+    </svg>
+  </g>
+  <g transform="translate(24.9565 29.4225) rotate(-42.27) skewX(3.19) translate(-24.9565 -29.4225)">
+    <svg x="-11.658" y="22.375" width="73.229" height="14.095" viewBox="0 0 73.2295 14.0951" overflow="visible" preserveAspectRatio="none">
+      <path d="M11.6874 0L73.2295 3.36235L62.8903 14.0951L0 12.1325L11.6874 0Z" fill="#FFF4E6"/>
+    </svg>
+  </g>
+  <g transform="translate(24.9565 215.803) rotate(-42.27) skewX(3.19) translate(-24.9565 -215.803)">
+    <svg x="-11.658" y="208.755" width="73.229" height="14.095" viewBox="0 0 73.2295 14.0951" overflow="visible" preserveAspectRatio="none">
+      <path d="M11.6874 0L73.2295 3.36235L62.8903 14.0951L0 12.1325L11.6874 0Z" fill="#FFF4E6"/>
+    </svg>
+  </g>
+</svg>

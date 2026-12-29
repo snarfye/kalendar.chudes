@@ -1,0 +1,14 @@
+@font-face {
+  font-family: "Stratos Black";
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+  src: url("../fronts/stratos-black.woff2") format("woff2"),
+       url("../fronts/stratos-black.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Stratos";
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fronts/stratos-regular.ttf") format("truetype");
+}

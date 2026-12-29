@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" overflow="visible" style="display: block;" width="438" height="330" viewBox="0 0 438 330" fill="none">
+  <g id="Frame">
+    <g clip-path="url(#clip0_0_147)">
+      <path id="Vector" d="M438 0.000775059H0V330.001H438V0.000775059Z" fill="#527EBB"/>
+      <g id="Bars">
+        <path id="Vector_2" d="M62.4 20.6263H0V239.767H62.4V20.6263Z" fill="#FFF6E7"/>
+        <path id="Vector_3" d="M124.8 20.6264H62.4001V239.767H124.8V20.6264Z" fill="#FFCA3E"/>
+        <path id="Vector_4" d="M187.2 20.6264H124.8V239.767H187.2V20.6264Z" fill="#ACD3F9"/>
+        <path id="Vector_5" d="M250.8 20.6264H187.2V239.767H250.8V20.6264Z" fill="#7DA2D3"/>
+        <path id="Vector_6" d="M313.2 20.6264H250.8V239.767H313.2V20.6264Z" fill="#FFBCDB"/>
+        <path id="Vector_7" d="M375.6 20.6264H313.2V239.767H375.6V20.6264Z" fill="#FB81B8"/>
+        <path id="Vector_8" d="M438 20.6264H375.6V239.767H438V20.6264Z" fill="#A7A5E8"/>
+      </g>
+      <g id="Middle">
+        <path id="Vector_9" d="M62.4 239.765H0V266.835H62.4V239.765Z" fill="#A7A5E8"/>
+        <path id="Vector_10" d="M187.2 239.765H124.8V266.835H187.2V239.765Z" fill="#FFBCDB"/>
+        <path id="Vector_11" d="M313.2 239.765H250.8V266.835H313.2V239.765Z" fill="#ACD3F9"/>
+        <path id="Vector_12" d="M438 239.765H375.6V266.835H438V239.765Z" fill="#FFF6E7"/>
+      </g>
+      <g id="Bottom">
+        <path id="Vector_13" d="M67.2 266.835H0V309.374H67.2V266.835Z" fill="#7DA2D3"/>
+        <path id="Vector_14" d="M134.4 266.835H67.1998V309.374H134.4V266.835Z" fill="#FFF6E7"/>
+        <path id="Vector_15" d="M187.2 266.835H134.4V309.374H187.2V266.835Z" fill="#A7A5E8"/>
+        <path id="Vector_16" d="M375.6 266.835H336V309.374H375.6V266.835Z" fill="#638CC4"/>
+      </g>
+    </g>
+  </g>
+  <defs>
+    <clipPath id="clip0_0_147">
+      <rect width="438" height="330" fill="white"/>
+    </clipPath>
+  </defs>
+</svg>
